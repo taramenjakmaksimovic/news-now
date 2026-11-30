@@ -1,4 +1,4 @@
-package com.example.newsnow
+package com.example.newsnow.navigation
 
 import kotlinx.serialization.Serializable
 
